@@ -3,12 +3,12 @@ images:
   # https://github.com/immich-app/immich/releases
   - registry: "ghcr.io"
     image: "immich-app/immich-server"
-    tag: "v3.3.5"
+    tag: "v3.4.1"
     name: "immich-server"
 
   - registry: "ghcr.io"
     image: "immich-app/immich-machine-learning"
-    tag: "v3.3.5"
+    tag: "v3.4.1"
     name: "immich-machine-learning"
 
   - registry: "ghcr.io"
@@ -43,7 +43,7 @@ images:
   # https://hub.docker.com/r/vaultwarden/server/tags?name=1.3
   - registry: "docker.io"
     image: "vaultwarden/server"
-    tag: "1.37.4-alpine"
+    tag: "1.37.5-alpine"
     name: "vaultwarden"
 
   # https://hub.docker.com/r/blinkospace/blinko/tags
@@ -69,7 +69,7 @@ images:
   # https://hub.docker.com/_/redis/tags?name=8
   - registry: "docker.io"
     image: "redis"
-    tag: "8.8.4"
+    tag: "8.10.3"
     name: "redis"
 
   # https://hub.docker.com/_/mysql/tags?name=8.0
@@ -106,14 +106,14 @@ images:
   # https://hub.docker.com/r/opensearchproject/opensearch/tags
   - registry: "docker.io"
     image: "opensearchproject/opensearch"
-    tag: "3.8.0"
+    tag: "3.9.0"
     name: "opensearch"
 
   # opensearch-dashboards 
   # https://hub.docker.com/r/opensearchproject/opensearch-dashboards/tags
   - registry: "docker.io"
     image: "opensearchproject/opensearch-dashboards"
-    tag: "3.8.0"
+    tag: "3.9.0"
     name: "opensearch-dashboards"
 
   # 中间件与开发运维 (Middleware & DevOps)
@@ -196,13 +196,13 @@ images:
   # https://hub.docker.com/r/snowdreamtech/frpc/tags?name=0.7
   - registry: "docker.io"
     image: "snowdreamtech/frpc"
-    tag: "0.71.0-alpine"
+    tag: "0.72.0-alpine"
     name: "frpc"
 
   # https://hub.docker.com/r/snowdreamtech/frpc/tags?name=0.7
   - registry: "docker.io"
     image: "snowdreamtech/frps"
-    tag: "0.71.0-alpine"
+    tag: "0.72.0-alpine"
     name: "frps"
 
   # https://hub.docker.com/_/nginx/tags
@@ -220,7 +220,7 @@ images:
   # https://hub.docker.com/r/cloudflare/cloudflared/tags?name=2026
   - registry: "docker.io"
     image: "cloudflare/cloudflared"
-    tag: "2026.10.4"
+    tag: "2026.10.7"
     name: "cloudflared"
 
   # 备份工具 (Backup)
@@ -234,7 +234,7 @@ images:
   # https://hub.docker.com/r/rustfs/rustfs/tags
   - registry: "docker.io"
     image: "rustfs/rustfs"
-    tag: "1.0.4"
+    tag: "1.0.5"
     name: "rustfs"
 
   # JRebel 授权服务 (JRebel License Server)
@@ -255,21 +255,21 @@ images:
   # https://github.com/pocket-id/pocket-id/pkgs/container/pocket-id
   - registry: "ghcr.io"
     image: "pocket-id/pocket-id"
-    tag: "v2.19.1"
+    tag: "v2.19.2"
     name: "pocket-id"
 
   # Homepage 仪表板
   # https://github.com/gethomepage/homepage/pkgs/container/homepage
   - registry: "ghcr.io"
     image: "gethomepage/homepage"
-    tag: "v2.7.0"
+    tag: "v2.8.0"
     name: "homepage"
 
   # 证书管理 (Certificate Management)
   # https://hub.docker.com/r/certimate/certimate/tags
   - registry: "docker.io"
     image: "certimate/certimate"
-    tag: "v0.4.36"
+    tag: "v0.4.37"
     name: "certimate"
 
   # n8n 
