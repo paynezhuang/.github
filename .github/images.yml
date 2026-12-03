@@ -298,4 +298,4 @@ images:
   - registry: "docker.io"
     image: "henrygd/beszel-agent"
     tag: "0.21"
-    name: "beszel-agent"
+    name: "beszel"
