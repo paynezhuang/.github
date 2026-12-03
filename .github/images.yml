@@ -3,12 +3,12 @@ images:
   # https://github.com/immich-app/immich/releases
   - registry: "ghcr.io"
     image: "immich-app/immich-server"
-    tag: "v3.4.1"
+    tag: "v3.4.2"
     name: "immich-server"
 
   - registry: "ghcr.io"
     image: "immich-app/immich-machine-learning"
-    tag: "v3.4.1"
+    tag: "v3.4.2"
     name: "immich-machine-learning"
 
   - registry: "ghcr.io"
@@ -25,7 +25,7 @@ images:
   # https://hub.docker.com/r/boredazfcuk/icloudpd/tags
   - registry: "docker.io"
     image: "boredazfcuk/icloudpd"
-    tag: "1.0.1381_25-10-2026"
+    tag: "1.0.1385_28-11-2026"
     name: "icloudpd"
 
   - registry: "docker.io"
@@ -37,7 +37,7 @@ images:
   # https://hub.docker.com/_/nextcloud/tags
   - registry: "docker.io"
     image: "nextcloud"
-    tag: "35.0.2-fpm-alpine"
+    tag: "35.0.3-fpm-alpine"
     name: "nextcloud"
 
   # https://hub.docker.com/r/vaultwarden/server/tags?name=1.3
@@ -49,7 +49,7 @@ images:
   # https://hub.docker.com/r/blinkospace/blinko/tags
   - registry: "docker.io"
     image: "blinkospace/blinko"
-    tag: "1.8.8"
+    tag: "1.8.9"
     name: "blinko"
 
   # 办公套件 (Office Suite)
@@ -69,7 +69,7 @@ images:
   # https://hub.docker.com/_/redis/tags?name=8
   - registry: "docker.io"
     image: "redis"
-    tag: "8.10.3"
+    tag: "8.8.4"
     name: "redis"
 
   # https://hub.docker.com/_/mysql/tags?name=8.0
@@ -93,27 +93,27 @@ images:
   # https://hub.docker.com/_/postgres/tags?name=17
   - registry: "docker.io"
     image: "postgres"
-    tag: "17.11-alpine"
+    tag: "17.12-alpine"
     name: "postgres"
 
   # https://hub.docker.com/_/postgres/tags?name=18
   - registry: "docker.io"
     image: "postgres"
-    tag: "18.6-alpine"
+    tag: "18.7-alpine"
     name: "postgres"
 
   # opensearch 
   # https://hub.docker.com/r/opensearchproject/opensearch/tags
   - registry: "docker.io"
     image: "opensearchproject/opensearch"
-    tag: "3.9.0"
+    tag: "3.10.1"
     name: "opensearch"
 
   # opensearch-dashboards 
   # https://hub.docker.com/r/opensearchproject/opensearch-dashboards/tags
   - registry: "docker.io"
     image: "opensearchproject/opensearch-dashboards"
-    tag: "3.9.0"
+    tag: "3.10.0"
     name: "opensearch-dashboards"
 
   # 中间件与开发运维 (Middleware & DevOps)
@@ -138,7 +138,7 @@ images:
   # https://hub.docker.com/r/nacos/nacos-server/tags?name=3
   - registry: "docker.io"
     image: "nacos/nacos-server"
-    tag: "v3.2.4"
+    tag: "v3.3.1"
     name: "nacos-server"
 
   - registry: "docker.io"
@@ -149,7 +149,7 @@ images:
   # https://hub.docker.com/r/apache/rocketmq/tags?name=5
   - registry: "docker.io"
     image: "apache/rocketmq"
-    tag: "5.4.0"
+    tag: "5.5.0"
     name: "rocketmq"
 
   - registry: "docker.io"
@@ -161,12 +161,12 @@ images:
   # https://forgejo.org/releases/
   - registry: "code.forgejo.org"
     image: "forgejo/forgejo"
-    tag: "17.0.1"
+    tag: "17.0.2"
     name: "forgejo"
 
   - registry: "code.forgejo.org"
     image: "forgejo/forgejo"
-    tag: "17.0.1-rootless"
+    tag: "17.0.2-rootless"
     name: "forgejo"
 
   - registry: "code.forgejo.org"
@@ -177,19 +177,19 @@ images:
   # https://github.com/woodpecker-ci/woodpecker/releases
   - registry: "docker.io"
     image: "woodpeckerci/woodpecker-server"
-    tag: "v3.19.0"
+    tag: "v3.21.0"
     name: "woodpecker-server"
 
   # https://github.com/woodpecker-ci/woodpecker/releases
   - registry: "docker.io"
     image: "woodpeckerci/woodpecker-agent"
-    tag: "v3.19.0"
+    tag: "v3.21.0"
     name: "woodpecker-agent"
 
   # https://github.com/woodpecker-ci/plugin-git/releases
   - registry: "docker.io"
     image: "woodpeckerci/plugin-git"
-    tag: "2.11.0"
+    tag: "2.12.1"
     name: "woodpecker-plugin-git"
 
   # 内网穿透 (Intranet Penetration)
@@ -208,19 +208,19 @@ images:
   # https://hub.docker.com/_/nginx/tags
   - registry: "docker.io"
     image: "nginx"
-    tag: "1.31.8-alpine"
+    tag: "1.31.6-alpine"
     name: "nginx"
 
   - registry: "docker.io"
     image: "nginx"
-    tag: "1.31.8-alpine-slim"
+    tag: "1.31.10-alpine-slim"
     name: "nginx"
 
   # Cloudflare 隧道 (Cloudflare Tunnel)
   # https://hub.docker.com/r/cloudflare/cloudflared/tags?name=2026
   - registry: "docker.io"
     image: "cloudflare/cloudflared"
-    tag: "2026.10.7"
+    tag: "2026.11.2"
     name: "cloudflared"
 
   # 备份工具 (Backup)
@@ -234,7 +234,7 @@ images:
   # https://hub.docker.com/r/rustfs/rustfs/tags
   - registry: "docker.io"
     image: "rustfs/rustfs"
-    tag: "1.0.5"
+    tag: "1.0.7"
     name: "rustfs"
 
   # JRebel 授权服务 (JRebel License Server)
@@ -255,26 +255,33 @@ images:
   # https://github.com/pocket-id/pocket-id/pkgs/container/pocket-id
   - registry: "ghcr.io"
     image: "pocket-id/pocket-id"
-    tag: "v2.19.2"
+    tag: "v2.19.3"
     name: "pocket-id"
 
   # Homepage 仪表板
   # https://github.com/gethomepage/homepage/pkgs/container/homepage
   - registry: "ghcr.io"
     image: "gethomepage/homepage"
-    tag: "v2.8.0"
+    tag: "v2.9.1"
     name: "homepage"
 
   # 证书管理 (Certificate Management)
   # https://hub.docker.com/r/certimate/certimate/tags
   - registry: "docker.io"
     image: "certimate/certimate"
-    tag: "v0.4.37"
+    tag: "v0.4.38"
     name: "certimate"
 
   # n8n 
   # https://hub.docker.com/r/n8nio/n8n/tags
   - registry: "docker.io"
     image: "n8nio/n8n"
-    tag: "2.36.0"
+    tag: "3.5.2"
     name: "n8n"
+
+  # komari 仪表板
+  # https://github.com/komari-monitor/komari
+  - registry: "ghcr.io"
+    image: "komari/komari"
+    tag: "1.6.2"
+    name: "komari"
