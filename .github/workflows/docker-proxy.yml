@@ -57,6 +57,7 @@ on:
           - "homepage"
           - "n8n"
           - "komari"
+          - "beszel"
       # 定义一个名为 "version" 的输入框
       version:
         description: '覆盖默认的镜像版本标签 (tag)'

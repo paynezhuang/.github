@@ -285,3 +285,10 @@ images:
     image: "komari/komari"
     tag: "1.6.2"
     name: "komari"
+
+  # beszel-agent 镜像
+  # https://hub.docker.com/r/henrygd/beszel-agent/tags
+  - registry: "docker.io"
+    image: "henrygd/beszel-agent"
+    tag: "0.21"
+    name: "beszel"
