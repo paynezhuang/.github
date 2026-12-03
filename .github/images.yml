@@ -282,7 +282,7 @@ images:
   # komari 仪表板
   # https://github.com/komari-monitor/komari
   - registry: "ghcr.io"
-    image: "komari/komari"
+    image: "komari-monitor/komari"
     tag: "1.6.2"
     name: "komari"
 
